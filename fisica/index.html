@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Collaudo tecnico SISFA - Fisica</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../stile.css">
+<script type="module" src="../lettore.mjs"></script>
+</head>
+<body>
+<main id="stage" aria-label="SISFA Puzzle — Fisica" data-balanced="../assets/f-balanced.mp4" data-uhd="../assets/f-uhd.mp4">
+  <video id="film" playsinline loop preload="none" disablepictureinpicture disableremoteplayback hidden aria-label="Cartolina audiovisiva"></video>
+  <button id="cover" type="button" disabled aria-label="Avvia la cartolina con audio"><img id="copertina" src="../assets/f-copertina.png" alt="SISFA Puzzle — Fisica, 1 gennaio 2027" fetchpriority="high"><span class="invito-avvio"><span id="invito-testo">Clicca qui per avviare il filmato</span><small>Audio attivo - il segnale di prova inizia dopo 10 secondi</small></span></button>
+  <div id="controls" hidden aria-label="Comandi di riproduzione">
+    <button id="pause" type="button" aria-label="Pausa">Ⅱ</button>
+    <button id="audio" type="button" aria-label="Disattiva audio" aria-pressed="false">♪</button>
+    <button id="full" type="button" aria-label="Schermo intero">⛶</button>
+  </div>
+  <p id="status" role="status" hidden></p>
+  <noscript>Per avviare questa cartolina occorre JavaScript.</noscript>
+</main>
+</body>
+</html>
